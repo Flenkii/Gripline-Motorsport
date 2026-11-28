@@ -1,8 +1,19 @@
 # Gripline Motorsport
 
-A plugin for **Forza Motorsport 5** on the Azimuth emulator. It makes the cockpit feel like a real car: the in-game steering wheel turns 1:1 with your real wheel, the driver's hands can be hidden, you can drive with the keyboard, and a live telemetry panel shows what the car is doing.
+**Your wheel. 1:1.** · *Dein Lenkrad. 1:1.*
 
-Gripline Motorsport is the Forza Motorsport 5 sibling of [Gripline](https://github.com/Flenkii/Gripline) for Forza Horizon 2. It runs as an Extra Options plugin.
+A cockpit mod for **Forza Motorsport 5 on PC** (Azimuth): the in-game steering wheel turns **1:1 with your real wheel** (900° or whatever you set), the driver's **hands can be hidden**, you can **drive with the keyboard**, and a **live telemetry panel** shows what your car is really doing. Everything is set in an **F8 menu** right in the game.
+The Forza Motorsport 5 sibling of [Gripline](https://github.com/Flenkii/Gripline) for Forza Horizon 2. One plugin for [Extra Options](https://github.com/RokkuDayo/ForzaHorizon2_ExtraOptions). Texts in English and German.
+
+**[⬇ Download the latest version](../../releases/latest)** · **[💬 Discord](https://discord.gg/g83eBcrq)** (help, ideas, new versions) · current version: **0.6.0**
+
+> Gripline Motorsport is new and in active development. The release list shows what is new.
+
+![The F8 menu in five of the ten colours, the live telemetry panel and the in-game cards](docs/screenshots/gripline-motorsport-overview.png)
+
+<sub>Pictures drawn by the mod's own menu and card code with `tools/preview.py`. More in [docs/screenshots](docs/screenshots).</sub>
+
+---
 
 ## Features
 
