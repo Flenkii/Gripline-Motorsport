@@ -1,0 +1,9 @@
+{
+  "format_version": 1,
+  "id": "gripline-motorsport",
+  "name": "Gripline Motorsport",
+  "author": "Flenkii",
+  "version": "0.6.0",
+  "description": "Cockpit steering wheel 1:1 with your real wheel for every car, hide hands, keyboard driving, in-game cards, F8 menu and live telemetry. Settings: F8 or Gripline_Motorsport.ini",
+  "dependencies": []
+}
